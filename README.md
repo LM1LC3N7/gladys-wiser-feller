@@ -108,5 +108,4 @@ the multi-arch image to GHCR and publishes the GitHub Release. The
 ## License
 
 Apache-2.0 (see [LICENSE](LICENSE)); ported logic under Apache-2.0, see
-[THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md). Wiser by Feller is a
-trademark of Feller AG; this project is not affiliated with Feller AG.
+[THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md). Wiser by Feller and its logo are trademarks of Feller AG and Schneider Electric SA. This integration is unofficial and is not affiliated with, endorsed or sponsored by Feller AG or Schneider Electric SA.

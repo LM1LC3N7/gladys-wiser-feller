@@ -151,5 +151,4 @@ d'une fois par intervalle.
 Logique portée de [aiowiserbyfeller](https://github.com/Syonix/aiowiserbyfeller)
 (Apache-2.0) et de l'intégration Home Assistant
 [ha-wiser-by-feller](https://github.com/Syonix/ha-wiser-by-feller) (Apache-2.0),
-d'après la documentation de l'API publiée par Feller AG. Wiser by Feller est
-une marque de Feller AG ; ce projet est sans lien avec Feller AG.
+d'après la documentation de l'API publiée par Feller AG. Wiser by Feller et son logo sont des marques de Feller AG et de Schneider Electric SA. Cette intégration est non officielle, sans lien avec Feller AG ni Schneider Electric SA, et non approuvée par elles.

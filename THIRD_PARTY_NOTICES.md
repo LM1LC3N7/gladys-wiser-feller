@@ -73,3 +73,5 @@ SOFTWARE.
 
 (The wiser-api repository carries the same notice, "Copyright (c) 2022 Feller
 AG, Switzerland".)
+
+Wiser by Feller and its logo are trademarks of Feller AG and Schneider Electric SA. This integration is unofficial and is not affiliated with, endorsed or sponsored by Feller AG and Schneider Electric SA.

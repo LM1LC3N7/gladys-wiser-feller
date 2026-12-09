@@ -145,6 +145,4 @@ interval.
 Logic ported from [aiowiserbyfeller](https://github.com/Syonix/aiowiserbyfeller)
 (Apache-2.0) and the Home Assistant integration
 [ha-wiser-by-feller](https://github.com/Syonix/ha-wiser-by-feller)
-(Apache-2.0), after the API documentation published by Feller AG. Wiser by
-Feller is a trademark of Feller AG; this project is not affiliated with Feller
-AG.
+(Apache-2.0), after the API documentation published by Feller AG. Wiser by Feller and its logo are trademarks of Feller AG and Schneider Electric SA. This integration is unofficial and is not affiliated with, endorsed or sponsored by Feller AG or Schneider Electric SA.

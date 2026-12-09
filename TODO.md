@@ -71,6 +71,7 @@ up to date at the end of every milestone.
 
 ## Decisions
 
+- **Logo (2026-12-09)**: none (forbidden): https://www.feller.ch/de/impressum §4 (the Feller AG mark and Schneider Electric SA marks may not be used for any purpose without the owner's written consent; the press page offers logos for reporters, but the impressum clause targets the marks); holders Feller AG and Schneider Electric SA read there. Trademark notice completed.
 - **Reference reused: Syonix/aiowiserbyfeller 2.2.2** (Apache-2.0, maintained,
   the library of the Home Assistant integration), cloned read-only in
   `_ref/aiowiserbyfeller`. Python, so its logic is ported to JavaScript (REST
